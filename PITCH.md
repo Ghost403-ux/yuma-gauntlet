@@ -30,7 +30,7 @@ CI. No wallet, no TAO, no GPU, no API key. Calibrate to a real subnet by
 importing a metagraph snapshot (JSON/CSV) or the free Taoswap API.
 
 Headline finding from the default gauntlet: with a 40% validator cartel,
-*every* scoring policy is EXPLOITABLE and attackers take 48–66% of emission.
+*every* scoring policy is EXPLOITABLE and attackers take 48–65% of emission.
 Policy choice cannot fix validator capture — and owners need to know that
 before testnet, not after mainnet.
 
