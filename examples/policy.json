@@ -1,0 +1,7 @@
+{
+  "name": "my_subnet_v2",
+  "type": "power",
+  "floor_quantile": 0.7,
+  "power": 3.0,
+  "ema_alpha": 0.5
+}

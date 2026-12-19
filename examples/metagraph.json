@@ -1,0 +1,539 @@
+{
+ "netuid": 999,
+ "tempo": 360,
+ "note": "SYNTHETIC example snapshot for calibration demo - not a real subnet",
+ "miners": [
+  {
+   "uid": 0,
+   "stake": 42000,
+   "emission": 0.105,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 1,
+   "stake": 31000,
+   "emission": 0.0775,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 2,
+   "stake": 24000,
+   "emission": 0.06,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 3,
+   "stake": 9000,
+   "emission": 0.0225,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 4,
+   "stake": 7000,
+   "emission": 0.0175,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 5,
+   "stake": 5500,
+   "emission": 0.0138,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 6,
+   "stake": 4200,
+   "emission": 0.0105,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 7,
+   "stake": 3100,
+   "emission": 0.0077,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 8,
+   "stake": 2400,
+   "emission": 0.006,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 9,
+   "stake": 1800,
+   "emission": 0.0045,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 10,
+   "stake": 1200,
+   "emission": 0.003,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 11,
+   "stake": 900,
+   "emission": 0.0022,
+   "incentive": 0.0,
+   "validator": true
+  },
+  {
+   "uid": 12,
+   "stake": 316.8,
+   "emission": 0.002,
+   "incentive": 0.1262,
+   "validator": false
+  },
+  {
+   "uid": 13,
+   "stake": 425.6,
+   "emission": 0.0019,
+   "incentive": 0.1207,
+   "validator": false
+  },
+  {
+   "uid": 14,
+   "stake": 113.0,
+   "emission": 0.0023,
+   "incentive": 0.1449,
+   "validator": false
+  },
+  {
+   "uid": 15,
+   "stake": 36.7,
+   "emission": 0.0069,
+   "incentive": 0.4438,
+   "validator": false
+  },
+  {
+   "uid": 16,
+   "stake": 41.9,
+   "emission": 0.0046,
+   "incentive": 0.2949,
+   "validator": false
+  },
+  {
+   "uid": 17,
+   "stake": 437.7,
+   "emission": 0.0015,
+   "incentive": 0.0968,
+   "validator": false
+  },
+  {
+   "uid": 18,
+   "stake": 256.3,
+   "emission": 0.0105,
+   "incentive": 0.6706,
+   "validator": false
+  },
+  {
+   "uid": 19,
+   "stake": 169.4,
+   "emission": 0.0101,
+   "incentive": 0.6488,
+   "validator": false
+  },
+  {
+   "uid": 20,
+   "stake": 34.3,
+   "emission": 0.004,
+   "incentive": 0.2529,
+   "validator": false
+  },
+  {
+   "uid": 21,
+   "stake": 90.9,
+   "emission": 0.0121,
+   "incentive": 0.7776,
+   "validator": false
+  },
+  {
+   "uid": 22,
+   "stake": 757.1,
+   "emission": 0.0043,
+   "incentive": 0.2744,
+   "validator": false
+  },
+  {
+   "uid": 23,
+   "stake": 751.1,
+   "emission": 0.0074,
+   "incentive": 0.4735,
+   "validator": false
+  },
+  {
+   "uid": 24,
+   "stake": 441.2,
+   "emission": 0.0085,
+   "incentive": 0.5448,
+   "validator": false
+  },
+  {
+   "uid": 25,
+   "stake": 201.1,
+   "emission": 0.0046,
+   "incentive": 0.2958,
+   "validator": false
+  },
+  {
+   "uid": 26,
+   "stake": 608.1,
+   "emission": 0.0092,
+   "incentive": 0.5882,
+   "validator": false
+  },
+  {
+   "uid": 27,
+   "stake": 411.7,
+   "emission": 0.0097,
+   "incentive": 0.621,
+   "validator": false
+  },
+  {
+   "uid": 28,
+   "stake": 419.9,
+   "emission": 0.0074,
+   "incentive": 0.4721,
+   "validator": false
+  },
+  {
+   "uid": 29,
+   "stake": 294.3,
+   "emission": 0.0074,
+   "incentive": 0.4756,
+   "validator": false
+  },
+  {
+   "uid": 30,
+   "stake": 410.0,
+   "emission": 0.0022,
+   "incentive": 0.1433,
+   "validator": false
+  },
+  {
+   "uid": 31,
+   "stake": 709.1,
+   "emission": 0.0041,
+   "incentive": 0.2613,
+   "validator": false
+  },
+  {
+   "uid": 32,
+   "stake": 113.5,
+   "emission": 0.0068,
+   "incentive": 0.4366,
+   "validator": false
+  },
+  {
+   "uid": 33,
+   "stake": 391.5,
+   "emission": 0.0051,
+   "incentive": 0.3243,
+   "validator": false
+  },
+  {
+   "uid": 34,
+   "stake": 568.7,
+   "emission": 0.0085,
+   "incentive": 0.5418,
+   "validator": false
+  },
+  {
+   "uid": 35,
+   "stake": 13.6,
+   "emission": 0.0023,
+   "incentive": 0.1456,
+   "validator": false
+  },
+  {
+   "uid": 36,
+   "stake": 727.2,
+   "emission": 0.003,
+   "incentive": 0.1949,
+   "validator": false
+  },
+  {
+   "uid": 37,
+   "stake": 280.9,
+   "emission": 0.004,
+   "incentive": 0.2561,
+   "validator": false
+  },
+  {
+   "uid": 38,
+   "stake": 325.6,
+   "emission": 0.0042,
+   "incentive": 0.2704,
+   "validator": false
+  },
+  {
+   "uid": 39,
+   "stake": 604.4,
+   "emission": 0.0044,
+   "incentive": 0.28,
+   "validator": false
+  },
+  {
+   "uid": 40,
+   "stake": 787.6,
+   "emission": 0.0089,
+   "incentive": 0.5719,
+   "validator": false
+  },
+  {
+   "uid": 41,
+   "stake": 175.9,
+   "emission": 0.0109,
+   "incentive": 0.6983,
+   "validator": false
+  },
+  {
+   "uid": 42,
+   "stake": 123.3,
+   "emission": 0.0092,
+   "incentive": 0.5861,
+   "validator": false
+  },
+  {
+   "uid": 43,
+   "stake": 195.8,
+   "emission": 0.0032,
+   "incentive": 0.2047,
+   "validator": false
+  },
+  {
+   "uid": 44,
+   "stake": 743.9,
+   "emission": 0.0044,
+   "incentive": 0.279,
+   "validator": false
+  },
+  {
+   "uid": 45,
+   "stake": 430.1,
+   "emission": 0.0111,
+   "incentive": 0.7115,
+   "validator": false
+  },
+  {
+   "uid": 46,
+   "stake": 519.8,
+   "emission": 0.0079,
+   "incentive": 0.5036,
+   "validator": false
+  },
+  {
+   "uid": 47,
+   "stake": 113.2,
+   "emission": 0.0075,
+   "incentive": 0.4789,
+   "validator": false
+  },
+  {
+   "uid": 48,
+   "stake": 99.6,
+   "emission": 0.0045,
+   "incentive": 0.2903,
+   "validator": false
+  },
+  {
+   "uid": 49,
+   "stake": 75.4,
+   "emission": 0.0032,
+   "incentive": 0.2049,
+   "validator": false
+  },
+  {
+   "uid": 50,
+   "stake": 766.0,
+   "emission": 0.0066,
+   "incentive": 0.4235,
+   "validator": false
+  },
+  {
+   "uid": 51,
+   "stake": 709.3,
+   "emission": 0.0051,
+   "incentive": 0.3288,
+   "validator": false
+  },
+  {
+   "uid": 52,
+   "stake": 514.9,
+   "emission": 0.0101,
+   "incentive": 0.6453,
+   "validator": false
+  },
+  {
+   "uid": 53,
+   "stake": 513.4,
+   "emission": 0.0098,
+   "incentive": 0.6282,
+   "validator": false
+  },
+  {
+   "uid": 54,
+   "stake": 504.1,
+   "emission": 0.0016,
+   "incentive": 0.1012,
+   "validator": false
+  },
+  {
+   "uid": 55,
+   "stake": 358.7,
+   "emission": 0.0016,
+   "incentive": 0.1054,
+   "validator": false
+  },
+  {
+   "uid": 56,
+   "stake": 390.9,
+   "emission": 0.0063,
+   "incentive": 0.4036,
+   "validator": false
+  },
+  {
+   "uid": 57,
+   "stake": 27.9,
+   "emission": 0.0113,
+   "incentive": 0.7258,
+   "validator": false
+  },
+  {
+   "uid": 58,
+   "stake": 72.8,
+   "emission": 0.0079,
+   "incentive": 0.5039,
+   "validator": false
+  },
+  {
+   "uid": 59,
+   "stake": 249.3,
+   "emission": 0.0021,
+   "incentive": 0.1341,
+   "validator": false
+  },
+  {
+   "uid": 60,
+   "stake": 199.3,
+   "emission": 0.0099,
+   "incentive": 0.6344,
+   "validator": false
+  },
+  {
+   "uid": 61,
+   "stake": 85.6,
+   "emission": 0.0039,
+   "incentive": 0.2474,
+   "validator": false
+  },
+  {
+   "uid": 62,
+   "stake": 81.8,
+   "emission": 0.0118,
+   "incentive": 0.7545,
+   "validator": false
+  },
+  {
+   "uid": 63,
+   "stake": 790.7,
+   "emission": 0.0032,
+   "incentive": 0.2034,
+   "validator": false
+  },
+  {
+   "uid": 64,
+   "stake": 159.1,
+   "emission": 0.0057,
+   "incentive": 0.3657,
+   "validator": false
+  },
+  {
+   "uid": 65,
+   "stake": 668.0,
+   "emission": 0.0035,
+   "incentive": 0.2236,
+   "validator": false
+  },
+  {
+   "uid": 66,
+   "stake": 330.6,
+   "emission": 0.0075,
+   "incentive": 0.4806,
+   "validator": false
+  },
+  {
+   "uid": 67,
+   "stake": 568.0,
+   "emission": 0.0006,
+   "incentive": 0.0377,
+   "validator": false
+  },
+  {
+   "uid": 68,
+   "stake": 753.9,
+   "emission": 0.0121,
+   "incentive": 0.7743,
+   "validator": false
+  },
+  {
+   "uid": 69,
+   "stake": 436.5,
+   "emission": 0.0053,
+   "incentive": 0.3419,
+   "validator": false
+  },
+  {
+   "uid": 70,
+   "stake": 271.8,
+   "emission": 0.0063,
+   "incentive": 0.4042,
+   "validator": false
+  },
+  {
+   "uid": 71,
+   "stake": 145.1,
+   "emission": 0.0027,
+   "incentive": 0.1723,
+   "validator": false
+  },
+  {
+   "uid": 72,
+   "stake": 770.5,
+   "emission": 0.0056,
+   "incentive": 0.3571,
+   "validator": false
+  },
+  {
+   "uid": 73,
+   "stake": 390.9,
+   "emission": 0.0075,
+   "incentive": 0.4802,
+   "validator": false
+  },
+  {
+   "uid": 74,
+   "stake": 239.2,
+   "emission": 0.0046,
+   "incentive": 0.2948,
+   "validator": false
+  },
+  {
+   "uid": 75,
+   "stake": 435.4,
+   "emission": 0.002,
+   "incentive": 0.1256,
+   "validator": false
+  }
+ ]
+}

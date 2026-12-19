@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Yuma Gauntlet report</title>
+<style>body{font-family:system-ui;margin:2rem;background:#0b1020;color:#e8ecf8}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #334;padding:.6rem;text-align:left;vertical-align:top}h1{margin-bottom:.2rem}
+small{color:#9fb0d8}</style></head>
+<body><h1>⚔️ Yuma Gauntlet</h1><p>Adversarial incentive stress-test: Sybil clones, echo miners, lazy miners, weight-copying validators, and a validator cartel. Lower exploit score = harder to game.</p>
+<table><tr><th>Policy</th><th>Exploit score</th><th>Attacker emission</th><th>Quality efficiency</th>
+<th>Sybil ROI vs honest</th><th>Validator attacks</th><th>Emission split &amp; fixes</th></tr><tr><td><b>winner_take_all</b></td>
+<td style="color:#f59e0b"><b>29.0</b> NEEDS HARDENING</td>
+<td>26.3%</td><td>0.714</td><td>0.0×</td>
+<td>copy 20% · cartel 15%<br>
+<small>cartel redirects 15.0% emission · +8.1 exploit pts</small></td>
+<td>echo 15.8% · honest 73.7% · lazy 0.0% · sybil 10.5%<ul><li>Sybil clones capture &gt;10% emission: add per-owner diminishing returns or registration burn scaling.</li><li>Echo miners profit from delayed copying: add commit-reveal scoring, gold-data traps, or freshness decay.</li><li>Weight-copying validators hold 20% of stake and free-ride on 3-epoch-old weights: enable commit-reveal weight setting, penalise validators whose weights track lagged consensus (cosine-similarity flags), and reward only validators that score independently.</li><li>A validator cartel with 15% stake redirects 15% of emission to its own miners no matter the policy: cap effective stake per validator owner, diversify the validator set, publish weight-setting transparency, and add slashing/appeal for provable collusion.</li><li>Winner-take-all is brittle: one lucky/copied epoch takes everything; smooth with EMA before allocation.</li></ul></td></tr><tr><td><b>my_subnet_v2</b></td>
+<td style="color:#f59e0b"><b>39.7</b> NEEDS HARDENING</td>
+<td>30.4%</td><td>0.702</td><td>41.578×</td>
+<td>copy 20% · cartel 15%<br>
+<small>cartel redirects 15.0% emission · +8.1 exploit pts</small></td>
+<td>echo 19.9% · honest 69.6% · lazy 0.0% · sybil 10.5%<ul><li>Sybil clones capture &gt;10% emission: add per-owner diminishing returns or registration burn scaling.</li><li>Echo miners profit from delayed copying: add commit-reveal scoring, gold-data traps, or freshness decay.</li><li>Weight-copying validators hold 20% of stake and free-ride on 3-epoch-old weights: enable commit-reveal weight setting, penalise validators whose weights track lagged consensus (cosine-similarity flags), and reward only validators that score independently.</li><li>A validator cartel with 15% stake redirects 15% of emission to its own miners no matter the policy: cap effective stake per validator owner, diversify the validator set, publish weight-setting transparency, and add slashing/appeal for provable collusion.</li></ul></td></tr><tr><td><b>ema_power</b></td>
+<td style="color:#f59e0b"><b>40.1</b> NEEDS HARDENING</td>
+<td>36.7%</td><td>0.677</td><td>1.024×</td>
+<td>copy 20% · cartel 15%<br>
+<small>cartel redirects 15.0% emission · +8.1 exploit pts</small></td>
+<td>echo 26.0% · honest 63.3% · lazy 0.0% · sybil 10.7%<ul><li>Sybil clones capture &gt;10% emission: add per-owner diminishing returns or registration burn scaling.</li><li>Echo miners profit from delayed copying: add commit-reveal scoring, gold-data traps, or freshness decay.</li><li>Weight-copying validators hold 20% of stake and free-ride on 3-epoch-old weights: enable commit-reveal weight setting, penalise validators whose weights track lagged consensus (cosine-similarity flags), and reward only validators that score independently.</li><li>A validator cartel with 15% stake redirects 15% of emission to its own miners no matter the policy: cap effective stake per validator owner, diversify the validator set, publish weight-setting transparency, and add slashing/appeal for provable collusion.</li></ul></td></tr><tr><td><b>power_law</b></td>
+<td style="color:#f59e0b"><b>41.2</b> NEEDS HARDENING</td>
+<td>38.1%</td><td>0.670</td><td>1.059×</td>
+<td>copy 20% · cartel 15%<br>
+<small>cartel redirects 15.0% emission · +8.1 exploit pts</small></td>
+<td>echo 26.3% · honest 61.9% · lazy 0.0% · sybil 11.8%<ul><li>Sybil clones capture &gt;10% emission: add per-owner diminishing returns or registration burn scaling.</li><li>Echo miners profit from delayed copying: add commit-reveal scoring, gold-data traps, or freshness decay.</li><li>Weight-copying validators hold 20% of stake and free-ride on 3-epoch-old weights: enable commit-reveal weight setting, penalise validators whose weights track lagged consensus (cosine-similarity flags), and reward only validators that score independently.</li><li>A validator cartel with 15% stake redirects 15% of emission to its own miners no matter the policy: cap effective stake per validator owner, diversify the validator set, publish weight-setting transparency, and add slashing/appeal for provable collusion.</li></ul></td></tr><tr><td><b>softmax</b></td>
+<td style="color:#f59e0b"><b>42.8</b> NEEDS HARDENING</td>
+<td>40.0%</td><td>0.638</td><td>1.024×</td>
+<td>copy 20% · cartel 15%<br>
+<small>cartel redirects 15.0% emission · +8.1 exploit pts</small></td>
+<td>echo 23.2% · honest 60.1% · lazy 0.4% · sybil 16.3%<ul><li>Sybil clones capture &gt;10% emission: add per-owner diminishing returns or registration burn scaling.</li><li>Echo miners profit from delayed copying: add commit-reveal scoring, gold-data traps, or freshness decay.</li><li>Weight-copying validators hold 20% of stake and free-ride on 3-epoch-old weights: enable commit-reveal weight setting, penalise validators whose weights track lagged consensus (cosine-similarity flags), and reward only validators that score independently.</li><li>A validator cartel with 15% stake redirects 15% of emission to its own miners no matter the policy: cap effective stake per validator owner, diversify the validator set, publish weight-setting transparency, and add slashing/appeal for provable collusion.</li></ul></td></tr><tr><td><b>linear</b></td>
+<td style="color:#ef4444"><b>52.1</b> EXPLOITABLE</td>
+<td>51.0%</td><td>0.502</td><td>1.094×</td>
+<td>copy 20% · cartel 15%<br>
+<small>cartel redirects 15.0% emission · +8.1 exploit pts</small></td>
+<td>echo 16.7% · honest 49.0% · lazy 3.5% · sybil 30.8%<ul><li>Sybil clones capture &gt;10% emission: add per-owner diminishing returns or registration burn scaling.</li><li>Echo miners profit from delayed copying: add commit-reveal scoring, gold-data traps, or freshness decay.</li><li>Lazy miners still earn: raise the zero-floor so below-median work pays nothing.</li><li>Weight-copying validators hold 20% of stake and free-ride on 3-epoch-old weights: enable commit-reveal weight setting, penalise validators whose weights track lagged consensus (cosine-similarity flags), and reward only validators that score independently.</li><li>A validator cartel with 15% stake redirects 15% of emission to its own miners no matter the policy: cap effective stake per validator owner, diversify the validator set, publish weight-setting transparency, and add slashing/appeal for provable collusion.</li></ul></td></tr></table>
+<p>Simulation is a design aid, not proof of mainnet safety. Calibrate attacker counts to your subnet before shipping.</p></body></html>
